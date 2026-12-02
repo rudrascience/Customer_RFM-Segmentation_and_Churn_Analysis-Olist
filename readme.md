@@ -11,73 +11,68 @@ An e-commerce company has thousands of customers but doesn't know:
 7. How does delivery performance affect customer satisfaction?
 8. How can the company increase repeat purchases?
 My job is to develop a complete analytical and predictive solution to answer these questions.
+
+## Repository Structure
 ```
-olist-customer-intelligence/
-│
-├── README.md
-├── LICENSE
-├── requirements.txt
-├── .gitignore
-│
-├── configs/
-│   └── config.yaml
+ecommerce-customer-intelligence-platform/
 │
 ├── data/
 │   ├── raw/
-│   │   └── README.md
 │   ├── processed/
-│   │   └── README.md
 │   └── README.md
 │
+├── sql/
+│   ├── 01_create_database.sql
+│   ├── 02_create_tables.sql
+│   ├── 03_data_validation.sql
+│   ├── 04_data_cleaning.sql
+│   ├── 05_customer_analysis.sql
+│   ├── 06_rfm_segmentation.sql
+│   ├── 07_churn_analysis.sql
+│   ├── 08_cohort_analysis.sql
+│   └── 09_advanced_analytics.sql
+│
 ├── notebooks/
-│   ├── 01_data_quality_and_exploration.ipynb
-│   ├── 02_customer_analytics.ipynb
-│   ├── 03_rfm_segmentation.ipynb
-│   ├── 04_cohort_retention.ipynb
-│   ├── 05_churn_label_and_features.ipynb
-│   ├── 06_churn_modeling.ipynb
-│   ├── 07_model_explainability.ipynb
-│   └── 08_retention_strategy_simulation.ipynb
+│   ├── 01_business_understanding.ipynb
+│   ├── 02_data_cleaning_eda.ipynb
+│   ├── 03_customer_rfm_analysis.ipynb
+│   ├── 04_churn_prediction.ipynb
+│   └── 05_model_explainability.ipynb
 │
 ├── src/
-│   ├── data/
-│   │   ├── load_data.py
-│   │   └── validate_data.py
-│   │
-│   ├── features/
-│   │   ├── customer_features.py
-│   │   ├── rfm_features.py
-│   │   └── churn_features.py
-│   │
-│   ├── segmentation/
-│   │   └── rfm_segmentation.py
-│   │
-│   ├── modeling/
-│   │   ├── train.py
-│   │   ├── evaluate.py
-│   │   └── predict.py
-│   │
-│   ├── evaluation/
-│   │   └── business_metrics.py
-│   │
-│   └── retention/
-│       └── campaign_simulator.py
+│   ├── data_loader.py
+│   ├── preprocessing.py
+│   ├── feature_engineering.py
+│   ├── train_model.py
+│   └── predict.py
 │
-├── sql/
-│   ├── 01_data_quality.sql
-│   ├── 02_customer_metrics.sql
-│   ├── 03_rfm_analysis.sql
-│   └── 04_cohort_retention.sql
+├── streamlit_app/
+│   ├── app.py
+│   ├── pages/
+│   │   ├── 01_Executive_Overview.py
+│   │   ├── 02_RFM_Segmentation.py
+│   │   ├── 03_Churn_Prediction.py
+│   │   └── 04_Customer_Insights.py
+│   └── utils.py
+│
+├── powerbi/
+│   ├── customer_intelligence.pbix
+│   └── dax_measures.md
 │
 ├── models/
 │   └── README.md
 │
 ├── reports/
-│   └── figures/
+│   ├── business_recommendations.md
+│   └── model_evaluation.md
 │
-├── app/
-│   └── streamlit_app.py
-
+├── images/
+│   └── dashboard_screenshots/
+│
+├── requirements.txt
+├── .gitignore
+├── README.md
+└── LICENSE
 ```
 ## Project Architecture
 ```
