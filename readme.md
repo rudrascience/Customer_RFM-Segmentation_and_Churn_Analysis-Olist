@@ -1,5 +1,11 @@
 # Customer_RFM-Segmentation_and_Churn_Analysis-Olist
 
+## Overview
+
+An end-to-end e-commerce analytics and machine learning
+platform built using the Olist Brazilian E-Commerce dataset.
+
+
 ## Business problem
 An e-commerce company has thousands of customers but doesn't know:
 1. Who are its most valuable customers?
@@ -12,6 +18,21 @@ An e-commerce company has thousands of customers but doesn't know:
 8. How can the company increase repeat purchases?
 My job is to develop a complete analytical and predictive solution to answer these questions.
 
+## Key Features
+
+- 1. Advanced SQL analytics - Customer RFM segmentation, Cohort Retention Analysis
+- 2. Customer churn prediction
+- 3. Model Building using regression
+- 4. Machine learning explainability using SHAP
+- 5. Interactive Streamlit application
+- 6. Power BI business dashboards
+
+
+## Technology Stack
+
+Python | PostgreSQL | SQL | Scikit-learn |
+XGBoost | SHAP | Streamlit | Power BI
+---
 ## Repository Structure
 ```
 ecommerce-customer-intelligence-platform/
@@ -112,5 +133,50 @@ ecommerce-customer-intelligence-platform/
     ├── test_features.py
     └── test_data_validation.py
 
+```
+
+---
+
+## Machine Learning Models
+
+- Logistic Regression
+- Random Forest
+- XGBoost
+
+## Model Evaluation
+
+Report:
+
+- ROC-AUC
+- PR-AUC
+- Precision
+- Recall
+- F1-score
+- Top-K precision
+
+## Dashboard
+
+[Add Power BI screenshots]
+
+## Streamlit Application
+
+[Add application screenshots]
+
+## Business Recommendations
+
+Explain how customer segmentation and churn
+prediction can improve retention strategies.
+
+## Installation
+
+Provide environment setup and execution instructions.
+
+## Dataset
+
+Kaggle Olist Brazilian E-Commerce Dataset.
+
+## License and Attribution
+
+Follow the original dataset license.
 
 
