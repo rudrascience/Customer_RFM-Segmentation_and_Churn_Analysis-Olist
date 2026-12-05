@@ -30,7 +30,7 @@ My job is to develop a complete analytical and predictive solution to answer the
 
 ## Technology Stack
 
-**Python** [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org/) | 
+**Python** [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org/)  
 - **Pandas** [![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](https://pandas.pydata.org/)
 - **NumPy** [![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)](https://numpy.org/)
 - **Matplotlib** [![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)](https://matplotlib.org/)
@@ -42,7 +42,7 @@ My job is to develop a complete analytical and predictive solution to answer the
 - **Statsmodels** ![statsmodels](https://img.shields.io/badge/statsmodels-blue?logo=statsmodels)
 - **SHAP** <img src="https://img.shields.io/badge/SHAP-E91E63?style=flat-square&logoColor=white" />
 
-| PostgreSQL  [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/) |
+| PostgreSQL  [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/) 
 | Streamlit [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=fff)](#) | Power BI 
 ---
 ## Repository Structure
