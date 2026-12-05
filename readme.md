@@ -30,7 +30,7 @@ My job is to develop a complete analytical and predictive solution to answer the
 
 ## Technology Stack
 
-Python | PostgreSQL | SQL | Scikit-learn |
+Python [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org/)| PostgreSQL | SQL | Scikit-learn |
 XGBoost | SHAP | Streamlit | Power BI
 ---
 ## Repository Structure
