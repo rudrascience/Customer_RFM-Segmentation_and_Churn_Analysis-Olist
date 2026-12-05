@@ -30,7 +30,18 @@ My job is to develop a complete analytical and predictive solution to answer the
 
 ## Technology Stack
 
-Python [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org/)| PostgreSQL | SQL | Scikit-learn |
+**Python** [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org/) | 
+- **Pandas** [![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](https://pandas.pydata.org/)
+- **NumPy** [![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)](https://numpy.org/)
+- **Matplotlib** [![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)](https://matplotlib.org/)
+- **Seaborn** [![Seaborn](https://img.shields.io/badge/Seaborn-4EAEAA?logo=python&logoColor=fff)](https://seaborn.pydata.org/)
+- **Scikit-learn** [![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/)
+- **LightGBM** <img src="https://img.shields.io/badge/LightGBM-02B2AC?style=flat-square" />
+- **SciPy** ![SciPy](	https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)
+- **Statsmodels** ![statsmodels](https://img.shields.io/badge/statsmodels-blue?logo=statsmodels)
+- **SHAP** <img src="https://img.shields.io/badge/SHAP-E91E63?style=flat-square&logoColor=white" />
+
+| PostgreSQL  [![PostgreSQL](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/) |
 XGBoost | SHAP | Streamlit | Power BI
 ---
 ## Repository Structure
