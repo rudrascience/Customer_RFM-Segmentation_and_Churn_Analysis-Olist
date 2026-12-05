@@ -41,7 +41,7 @@ My job is to develop a complete analytical and predictive solution to answer the
 - **Statsmodels** ![statsmodels](https://img.shields.io/badge/statsmodels-blue?logo=statsmodels)
 - **SHAP** <img src="https://img.shields.io/badge/SHAP-E91E63?style=flat-square&logoColor=white" />
 
-| PostgreSQL  [![PostgreSQL](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/) |
+| PostgreSQL  [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/) |
 XGBoost | SHAP | Streamlit | Power BI
 ---
 ## Repository Structure
