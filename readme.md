@@ -37,12 +37,13 @@ My job is to develop a complete analytical and predictive solution to answer the
 - **Seaborn** [![Seaborn](https://img.shields.io/badge/Seaborn-4EAEAA?logo=python&logoColor=fff)](https://seaborn.pydata.org/)
 - **Scikit-learn** [![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/stable/)
 - **LightGBM** <img src="https://img.shields.io/badge/LightGBM-02B2AC?style=flat-square" />
+- **XGBoost**
 - **SciPy** ![SciPy](	https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)
 - **Statsmodels** ![statsmodels](https://img.shields.io/badge/statsmodels-blue?logo=statsmodels)
 - **SHAP** <img src="https://img.shields.io/badge/SHAP-E91E63?style=flat-square&logoColor=white" />
 
 | PostgreSQL  [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/) |
-XGBoost | SHAP | Streamlit | Power BI
+| Streamlit [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=fff)](#) | Power BI 
 ---
 ## Repository Structure
 ```
