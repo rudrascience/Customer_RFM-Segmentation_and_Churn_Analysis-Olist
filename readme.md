@@ -644,7 +644,7 @@ Track monthly customer retention to understand whether acquisition campaigns gen
 
 The current experimental churn models require further validation.
 
-Future work should prioritize label quality, temporal validation, class imbalance, and business-relevant evaluation metrics before deployment.
+
 
 ---
 
@@ -674,7 +674,8 @@ Although the project covers multiple customer analytics workflows, several impro
 | Dashboard | Add customer lifetime value and campaign ROI |
 | Analytics Engineering | Automate data preparation and validation |
 | Deployment | Containerize the application using Docker |
-
+<br>
+Future work should prioritize label quality, temporal validation, class imbalance, and business-relevant evaluation metrics before deployment.
 ---
 
 # Key Takeaways
@@ -699,7 +700,7 @@ By combining customer segmentation, behavioral analytics, and retention measurem
 
 # Author
 
-**Rudra Science**
+**Rudrajit Das**
 
 Data Science | Customer Analytics | Machine Learning | SQL | Business Intelligence
 
