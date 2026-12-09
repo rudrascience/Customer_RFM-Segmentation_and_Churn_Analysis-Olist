@@ -56,9 +56,9 @@ ecommerce-customer-intelligence-platform/
 │   └── README.md
 │
 ├── sql/
-│   ├── 01_create_database.sql
-│   ├── 02_create_tables.sql
-│   ├── 03_data_validation.sql
+│   ├── 00_table_creation.sql
+│   ├── 01_monthly_revenue_trends.sql
+│   ├── 02_repeat_purchase_rate.sql
 │   ├── 04_data_cleaning.sql
 │   ├── 05_customer_analysis.sql
 │   ├── 06_rfm_segmentation.sql
